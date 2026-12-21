@@ -1,0 +1,5 @@
+*.env
+*.key
+*.pcap
+__pycache__/
+*.pyc
