@@ -1,0 +1,17 @@
+PDC MID-PROGRESS PERFORMANCE RESULTS
+
+Number of chains: 200000
+Number of OpenMP threads: 4
+
+Serial execution time: 41.6457 seconds
+Parallel execution time: 10.3905 seconds
+
+Speedup: 4.01x
+Parallel efficiency: 100.3%
+
+Correctness Verification:
+PASS - Parallel table matches serial table exactly.
+200000 chains checked.
+
+Independent ZIP extraction, compilation,
+execution and correctness verification completed.
